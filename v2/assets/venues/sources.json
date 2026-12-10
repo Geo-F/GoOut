@@ -1,0 +1,151 @@
+{
+  "description": "Illustrative stock photos for fictional GoOut venues. The actual photo locations are not represented as Athens. All images are stored locally; the application does not fetch these URLs.",
+  "license": "https://unsplash.com/license",
+  "checked": "2026-12-10",
+  "images": [
+    {
+      "file": "stasi.jpg",
+      "sourceImage": "https://images.unsplash.com/photo-1554118811-1e0d58224f24",
+      "sourcePage": null,
+      "photographer": "Not independently identified",
+      "reusedFrom": "../cafe.jpg",
+      "downloadUrl": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1400&q=80&fit=crop"
+    },
+    {
+      "file": "misofeggaro.jpg",
+      "sourceImage": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4",
+      "sourcePage": null,
+      "photographer": "Not independently identified",
+      "reusedFrom": "../food.jpg",
+      "downloadUrl": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1400&q=80&fit=crop"
+    },
+    {
+      "file": "chartino.jpg",
+      "sourceImage": "https://images.unsplash.com/photo-1754842382582-b643e9af5a27",
+      "sourcePage": "https://unsplash.com/photos/sunlight-streams-into-a-modern-cafe-interior-U_lZQfczRRw",
+      "photographer": "Julen Rey Azcona",
+      "reusedFrom": null,
+      "downloadUrl": "https://images.unsplash.com/photo-1754842382582-b643e9af5a27?fm=jpg&w=900&h=600&fit=crop&q=75"
+    },
+    {
+      "file": "nima.jpg",
+      "sourceImage": "https://images.unsplash.com/photo-1514933651103-005eec06c04b",
+      "sourcePage": null,
+      "photographer": "Not independently identified",
+      "reusedFrom": "../bar.jpg",
+      "downloadUrl": "https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=1400&q=80&fit=crop"
+    },
+    {
+      "file": "mikriavli.jpg",
+      "sourceImage": "https://images.unsplash.com/photo-1757259389399-549b304a8688",
+      "sourcePage": "https://unsplash.com/photos/restaurant-tables-under-an-archway-on-a-sunny-street-AYUAgvzL83c",
+      "photographer": "Tahmina Mustafayeva",
+      "reusedFrom": "../terrace.jpg",
+      "downloadUrl": "https://images.unsplash.com/photo-1757259389399-549b304a8688?w=1400&q=80&fit=crop"
+    },
+    {
+      "file": "rythmos.jpg",
+      "sourceImage": "https://images.unsplash.com/photo-1777296205611-796a4ffcee82",
+      "sourcePage": "https://unsplash.com/photos/band-performing-live-music-in-a-dimly-lit-bar-TEduS94ApXg",
+      "photographer": "Zhang Ziyu",
+      "reusedFrom": null,
+      "downloadUrl": "https://images.unsplash.com/photo-1777296205611-796a4ffcee82?fm=jpg&w=900&h=600&fit=crop&q=75"
+    },
+    {
+      "file": "kokkos.jpg",
+      "sourceImage": "https://images.unsplash.com/photo-1752757257738-9a4f136b3f87",
+      "sourcePage": "https://unsplash.com/photos/a-cozy-coffee-shop-interior-with-wooden-details-dqI5cbznt8s",
+      "photographer": "Haberdoedas",
+      "reusedFrom": null,
+      "downloadUrl": "https://images.unsplash.com/photo-1752757257738-9a4f136b3f87?fm=jpg&w=900&h=600&fit=crop&q=75"
+    },
+    {
+      "file": "panokipos.jpg",
+      "sourceImage": "https://images.unsplash.com/photo-1570560258879-af7f8e1447ac",
+      "sourcePage": "https://unsplash.com/photos/people-inside-eatery-WWST6E8LxeE",
+      "photographer": "Paul Griffin",
+      "reusedFrom": null,
+      "downloadUrl": "https://images.unsplash.com/photo-1570560258879-af7f8e1447ac?fm=jpg&w=900&h=600&fit=crop&q=75"
+    },
+    {
+      "file": "triapiata.jpg",
+      "sourceImage": "https://images.unsplash.com/photo-1718143801531-b6f3a2d958a9",
+      "sourcePage": "https://unsplash.com/photos/a-table-and-chairs-outside-of-a-restaurant-9ERxqfOCYWA",
+      "photographer": "Tadeusz Zachwieja",
+      "reusedFrom": null,
+      "downloadUrl": "https://images.unsplash.com/photo-1718143801531-b6f3a2d958a9?fm=jpg&w=900&h=600&fit=crop&q=75"
+    },
+    {
+      "file": "defterosgyros.jpg",
+      "sourceImage": "https://images.unsplash.com/photo-1772381617906-507db21eba68",
+      "sourcePage": "https://unsplash.com/photos/bar-counter-with-bottles-plants-and-stools-G6gQ05OYid4",
+      "photographer": "Yan Kolesnyk",
+      "reusedFrom": null,
+      "downloadUrl": "https://images.unsplash.com/photo-1772381617906-507db21eba68?fm=jpg&w=900&h=600&fit=crop&q=75"
+    },
+    {
+      "file": "proiniselida.jpg",
+      "sourceImage": "https://images.unsplash.com/photo-1764964048064-a48368fe7c3e",
+      "sourcePage": "https://unsplash.com/photos/modern-coffee-shop-interior-with-hanging-edison-bulbs-IKvl3PLi8pQ",
+      "photographer": "Tim Raderschad",
+      "reusedFrom": null,
+      "downloadUrl": "https://images.unsplash.com/photo-1764964048064-a48368fe7c3e?fm=jpg&w=900&h=600&fit=crop&q=75"
+    },
+    {
+      "file": "kryfistoa.jpg",
+      "sourceImage": "https://images.unsplash.com/photo-1771830916703-8288dcc093da",
+      "sourcePage": "https://unsplash.com/photos/courtyard-with-chairs-table-and-potted-plants-Ev-tfJZ9DD8",
+      "photographer": "Elist Nguyen",
+      "reusedFrom": null,
+      "downloadUrl": "https://images.unsplash.com/photo-1771830916703-8288dcc093da?fm=jpg&w=900&h=600&fit=crop&q=75"
+    },
+    {
+      "file": "platia.jpg",
+      "sourceImage": "https://images.unsplash.com/photo-1761515397115-606a6897eb44",
+      "sourcePage": "https://unsplash.com/photos/restaurant-booths-with-plants-and-modern-lighting-tfwoItOBCQg",
+      "photographer": "Allen Y",
+      "reusedFrom": null,
+      "downloadUrl": "https://images.unsplash.com/photo-1761515397115-606a6897eb44?fm=jpg&w=900&h=600&fit=crop&q=75"
+    },
+    {
+      "file": "kipos.jpg",
+      "sourceImage": "https://images.unsplash.com/photo-1654000131441-aa98784fe6ef",
+      "sourcePage": "https://unsplash.com/photos/a-long-table-surrounded-by-lots-of-plants-IK55WVL21lM",
+      "photographer": "Matea Brajdić",
+      "reusedFrom": null,
+      "downloadUrl": "https://images.unsplash.com/photo-1654000131441-aa98784fe6ef?fm=jpg&w=900&h=600&fit=crop&q=75"
+    },
+    {
+      "file": "limoni.jpg",
+      "sourceImage": "https://images.unsplash.com/photo-1791540143282-35792eb97eca",
+      "sourcePage": "https://unsplash.com/photos/restaurant-patio-with-vine-covered-pergola-D0aC4XN0Ey0",
+      "photographer": "Tatyana Rubleva",
+      "reusedFrom": null,
+      "downloadUrl": "https://images.unsplash.com/photo-1791540143282-35792eb97eca?fm=jpg&w=900&h=600&fit=crop&q=75"
+    },
+    {
+      "file": "stegaki.jpg",
+      "sourceImage": "https://images.unsplash.com/photo-1772057593039-372e8622c6be",
+      "sourcePage": "https://unsplash.com/photos/cozy-cafe-interior-with-small-potted-plants-on-tables-4qIcBCy-LdA",
+      "photographer": "Vlad Ionita",
+      "reusedFrom": null,
+      "downloadUrl": "https://images.unsplash.com/photo-1772057593039-372e8622c6be?fm=jpg&w=900&h=600&fit=crop&q=75"
+    },
+    {
+      "file": "rodi.jpg",
+      "sourceImage": "https://images.unsplash.com/photo-1786805723575-6da5633221ab",
+      "sourcePage": "https://unsplash.com/photos/outdoor-cafe-terrace-with-green-tables-LF_-KAiCPK4",
+      "photographer": "Monaz Hastam",
+      "reusedFrom": null,
+      "downloadUrl": "https://images.unsplash.com/photo-1786805723575-6da5633221ab?fm=jpg&w=900&h=600&fit=crop&q=75"
+    },
+    {
+      "file": "nychteri.jpg",
+      "sourceImage": "https://images.unsplash.com/photo-1777063660133-bb6854a4fecc",
+      "sourcePage": "https://unsplash.com/photos/a-well-stocked-bar-with-stools-and-seating-x8uH8hjOWJs",
+      "photographer": "Franco Debartolo",
+      "reusedFrom": null,
+      "downloadUrl": "https://images.unsplash.com/photo-1777063660133-bb6854a4fecc?fm=jpg&w=900&h=600&fit=crop&q=75"
+    }
+  ]
+}
